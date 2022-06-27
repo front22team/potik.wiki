@@ -1,4 +1,4 @@
-Welcome to the potik wiki!
+Welcome to the POTIK wiki!
 
 Context of files with business process:
 
